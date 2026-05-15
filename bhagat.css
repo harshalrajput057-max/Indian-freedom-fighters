@@ -1,0 +1,73 @@
+.navbar{
+  background-color:#FF9933;
+}
+.nav-item {
+  padding: 10px 20px;
+}
+.nav-item:hover {
+  background-color: white;
+  
+}
+.nav-item:hover.nav-link {
+  color: white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.box1
+{
+    height: 600px;
+    background:    linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url('bhagat9.jpg');
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    position: relative;
+
+}
+.box2
+{
+    height: 900px;
+    background:    linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url('bhagat7.jpg');
+    background-position: center;
+    background-size: cover;
+     background-size: cover;
+    position: relative;
+}
+.box3
+{
+    height: 1000px;
+    background:    linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url('bhagat10.jpg');
+    background-position: center;
+    background-size: cover;
+     background-size: cover;
+    position: relative;
+}
+.myheading
+{
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-family: sans-serif;
+
+}
+.myheading h1
+{
+    font-size: 80px;
+    font-weight: 100;
+}
+.myheading p 
+{
+    font-weight: 100px;
+}

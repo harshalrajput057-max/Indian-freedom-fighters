@@ -1,0 +1,13 @@
+.navbar{
+  background-color:#FF9933;
+}
+.nav-item {
+  padding: 10px 20px;
+}
+.nav-item:hover {
+  background-color: white;
+  
+}
+.nav-item:hover.nav-link {
+  color: white;
+}
